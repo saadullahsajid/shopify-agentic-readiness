@@ -1,6 +1,19 @@
-# shopify-agentic-readiness
+<div align="center">
+
+# 🛒🤖 shopify-agentic-readiness
 
 **Is a Shopify store ready to sell inside ChatGPT, Microsoft Copilot and Google Gemini?**
+
+[![Tests](https://github.com/saadullahsajid/shopify-agentic-readiness/actions/workflows/test.yml/badge.svg)](https://github.com/saadullahsajid/shopify-agentic-readiness/actions/workflows/test.yml)
+![Node](https://img.shields.io/badge/node-%E2%89%A518-339933?logo=node.js&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+![Shopify](https://img.shields.io/badge/Shopify-Agentic%20Storefronts-95BF47?logo=shopify&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Hire me](https://img.shields.io/badge/Need%20help%3F-Hire%20a%20Shopify%20developer-ff6b35)](https://saadullahsajid.com)
+
+<img src="assets/demo.svg" alt="Terminal demo: shopify-agentic-readiness scores a store 70/100 and lists fixes" width="760">
+
+</div>
 
 Shopify products can now be found and bought inside AI assistants (Shopify Agentic Storefronts). Many stores stay invisible there because of missing policies, thin product data or unclear variant names. This small CLI checks a store's **public** data and tells you what to fix.
 
@@ -11,6 +24,9 @@ Shopify products can now be found and bought inside AI assistants (Shopify Agent
 
 ```bash
 npx shopify-agentic-readiness your-store.com
+
+# or straight from GitHub
+npx github:saadullahsajid/shopify-agentic-readiness your-store.com
 ```
 
 ## Example
