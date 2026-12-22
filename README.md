@@ -5,6 +5,8 @@
 **Is a Shopify store ready to sell inside ChatGPT, Microsoft Copilot and Google Gemini?**
 
 [![Tests](https://github.com/saadullahsajid/shopify-agentic-readiness/actions/workflows/test.yml/badge.svg)](https://github.com/saadullahsajid/shopify-agentic-readiness/actions/workflows/test.yml)
+[![npm](https://img.shields.io/npm/v/shopify-agentic-readiness?color=cb3837&logo=npm)](https://www.npmjs.com/package/shopify-agentic-readiness)
+[![Downloads](https://img.shields.io/npm/dm/shopify-agentic-readiness?color=cb3837)](https://www.npmjs.com/package/shopify-agentic-readiness)
 ![Node](https://img.shields.io/badge/node-%E2%89%A518-339933?logo=node.js&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![Shopify](https://img.shields.io/badge/Shopify-Agentic%20Storefronts-95BF47?logo=shopify&logoColor=white)
