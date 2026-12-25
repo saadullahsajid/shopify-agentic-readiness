@@ -1,6 +1,6 @@
 {
   "name": "shopify-agentic-readiness",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Check if a Shopify store is ready to sell inside ChatGPT, Copilot and Gemini (agentic commerce). Zero dependencies, public data only.",
   "type": "module",
   "bin": { "shopify-agentic-readiness": "bin/cli.js" },
